@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "tag": "20251013-015900",
+    "data_dir": "C:\\Users\\tomas\\Desktop\\MILP\\I4",
+    "seed": 42,
+    "iters": 1000,
+    "qmin": 0.1,
+    "qmax": 0.35,
+    "temp0": 1.0,
+    "cooling": 0.999,
+    "patience": 200,
+    "Tmin": 1e-05,
+    "alpha": 0.15,
+    "grid_with_outputs": true,
+    "no_alns": false
+  },
+  "rows": [
+    {
+      "name": "ALNS_a0.15",
+      "alpha": 0.15,
+      "vehicles": 22,
+      "distance_m": 1595165.75,
+      "oper_cost": 2784678.625,
+      "compact_cost": 15540404.55455899,
+      "total_time_s": 600334,
+      "makespan_s": 31173,
+      "Z_model": 4698037.514433848
+    }
+  ]
+}
